@@ -1,8 +1,8 @@
 <h1 align="center">Hey There</h1>
 
 ````
-# > OST Developer
-# > Penetration Tester
+# > Research & Development
+# > Adversary Emulation
 # > Self-proclaimed Wizard
 # > Please don't scrape me ;(
 ````
